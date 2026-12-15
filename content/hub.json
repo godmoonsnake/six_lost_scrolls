@@ -1,0 +1,203 @@
+{
+  "width": 2400,
+  "height": 1600,
+  "tile": 96,
+  "study": {
+    "x": 695,
+    "y": 1290
+  },
+  "gate": {
+    "x": 1230,
+    "y": 1380
+  },
+  "banyan": {
+    "x": 1200,
+    "y": 830
+  },
+  "board": {
+    "x": 1430,
+    "y": 830
+  },
+  "houses": [
+    {
+      "region": "hampi",
+      "state": "Karnataka",
+      "place": "Hampi",
+      "facade": {
+        "sketched": "karnataka-ink",
+        "painted": "karnataka-wash",
+        "restored": "karnataka"
+      },
+      "door": {
+        "x": 400,
+        "y": 810
+      },
+      "lobby": {
+        "map": "hampi-gallery",
+        "exhibits": [
+          "hall",
+          "chariot"
+        ],
+        "portrait": "chariot",
+        "keeper": "Thatha Venkanna",
+        "card": "At Hampi the stone chariot stands in the courtyard of the Vijaya Vithala Temple, known for its musical pillars.",
+        "source": "https://vijayanagara.nic.in/en/tourist-place/stone-chariot-hampi/",
+        "story": ""
+      },
+      "music": "explore",
+      "note": "Each pillar remembers its own note. Listen before you answer.",
+      "power": "Echo Strike",
+      "icon": "♫"
+    },
+    {
+      "region": "dholavira",
+      "state": "Gujarat",
+      "place": "Dholavira",
+      "facade": {
+        "sketched": "gujarat-ink",
+        "painted": "gujarat-wash",
+        "restored": "gujarat"
+      },
+      "door": {
+        "x": 600,
+        "y": 405
+      },
+      "lobby": {
+        "map": "dholavira-gallery",
+        "exhibits": [
+          "tanks",
+          "arrival2"
+        ],
+        "portrait": "arrival2",
+        "keeper": "Rukhsana",
+        "card": "At Dholavira, two seasonal streams supplied water. People built reservoirs and drains to manage it.",
+        "source": "https://whc.unesco.org/en/list/1645/",
+        "story": "Our seal puzzle is invented. Matching shapes here does not translate the Indus script."
+      },
+      "music": "rann",
+      "note": "A little water can go a long way if you give it a path.",
+      "power": "Water Walker",
+      "icon": "≈"
+    },
+    {
+      "region": "kerala",
+      "state": "Kerala",
+      "place": "Alappuzha",
+      "facade": {
+        "sketched": "keralahouse-ink",
+        "painted": "keralahouse-wash",
+        "restored": "keralahouse"
+      },
+      "door": {
+        "x": 1200,
+        "y": 370
+      },
+      "lobby": {
+        "map": "kerala-gallery",
+        "exhibits": [
+          "regatta",
+          "deck"
+        ],
+        "portrait": "opponents",
+        "keeper": "Gurukkal Amma",
+        "card": "A snake boat can carry over a hundred rowers. They sing vanchipattu to keep their strokes together.",
+        "source": "https://www.keralatourism.org/event/pamba-boatrace/97/",
+        "story": "Our drum score and the captain’s challenge are fictional."
+      },
+      "music": "palms",
+      "note": "A hundred hands, one stroke. Bring your crew home together.",
+      "power": "Kalari Arts",
+      "icon": "✦"
+    },
+    {
+      "region": "meghalaya",
+      "state": "Meghalaya",
+      "place": "Living bridges",
+      "facade": {
+        "sketched": "cloudhouse-ink",
+        "painted": "cloudhouse-wash",
+        "restored": "cloudhouse"
+      },
+      "door": {
+        "x": 1810,
+        "y": 425
+      },
+      "lobby": {
+        "map": "meghalaya-gallery",
+        "exhibits": [
+          "ravine",
+          "keeper"
+        ],
+        "portrait": "keeper",
+        "keeper": "Bah Kyn",
+        "card": "Khasi and Jaintia communities guide the roots of rubber fig trees into living bridges over many years.",
+        "source": "https://rc-www.meghalayatourism.in/experiences-4/living-root-bridges/",
+        "story": "Our instant Root Call is magic."
+      },
+      "music": "mist",
+      "note": "Leave a root for someone you may never meet.",
+      "power": "Root Call",
+      "icon": "❧"
+    },
+    {
+      "region": "abhaneri",
+      "state": "Rajasthan",
+      "place": "Abhaneri",
+      "facade": {
+        "sketched": "haveli-ink",
+        "painted": "haveli-wash",
+        "restored": "haveli"
+      },
+      "door": {
+        "x": 2010,
+        "y": 820
+      },
+      "lobby": {
+        "map": "abhaneri-gallery",
+        "exhibits": [
+          "baori",
+          "mela"
+        ],
+        "portrait": "mela",
+        "keeper": "Bhanwar Lal ji",
+        "card": "Chand Baori has about 3,500 steps. People gathered here for water and relief from the heat.",
+        "source": "https://www.tourism.rajasthan.gov.in/content/rajasthan-tourism/en/tourist-destinations/chand-baori.html",
+        "story": "The moving stones belong to Meera’s story."
+      },
+      "music": "fair",
+      "note": "You stayed for the ending. Now pass the story on.",
+      "power": "Puppet Strings",
+      "icon": "❖"
+    },
+    {
+      "region": "konark",
+      "state": "Odisha",
+      "place": "Konark",
+      "facade": {
+        "sketched": "odishahouse-ink",
+        "painted": "odishahouse-wash",
+        "restored": "odishahouse"
+      },
+      "door": {
+        "x": 1770,
+        "y": 1300
+      },
+      "lobby": {
+        "map": "konark-gallery",
+        "exhibits": [
+          "solar",
+          "guru"
+        ],
+        "portrait": "guru",
+        "keeper": "Guru Sanjukta",
+        "card": "The Sun Temple’s 24 carved wheels form a monumental chariot. Its wheels can also serve as sundials.",
+        "source": "https://odishatourism.gov.in/en/places/konark-sun-temple",
+        "story": "Six stories, six places. Keep them alive."
+      },
+      "music": "dawn",
+      "note": "Follow the shadow. It will tell you where the light begins.",
+      "power": "Sunbeam",
+      "icon": "☀"
+    }
+  ]
+}

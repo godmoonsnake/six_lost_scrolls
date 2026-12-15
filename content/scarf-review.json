@@ -1,0 +1,60 @@
+{
+  "karnataka": {
+    "status": "needs cultural review",
+    "approved": false,
+    "source": "https://bagalkot.nic.in/en/handloom/",
+    "review": "Review the Ilkal-inspired contrast border and Venkanna’s line. A game scarf, not a reproduction of a sari."
+  },
+  "nalanda": {
+    "status": "needs cultural review",
+    "approved": false,
+    "review": "Fictional keepsake. Review six bands in journey order: stepped edge, dots, gold stripe, chevrons, waves and diamonds. No historic textile attribution."
+  },
+  "gujarat": {
+    "status": "needs cultural review",
+    "approved": false,
+    "sources": [
+      "https://gujarattourism.com/kutch-zone/kutch/bandhani.html",
+      "https://shop.khamir.org/pages/know-the-crafts"
+    ],
+    "review": "Separate Bandhani resist dots and mirror-work trim. No community-specific embroidery copied."
+  },
+  "kerala": {
+    "status": "needs cultural review",
+    "approved": false,
+    "sources": [
+      "https://www.keralatourism.org/faq/what-is-kerala-sari-and-mundu"
+    ],
+    "review": "Cream with a gold edge inspired by kasavu. Keep Meera’s own silhouette."
+  },
+  "meghalaya": {
+    "status": "needs cultural review",
+    "approved": false,
+    "sources": [
+      "https://www.netkp.org/public/index.php/traditionaltechdetail/59",
+      "https://www.nesfas.in/wp-content/uploads/2020/03/Value-Chain-of-Eri-Silk-Ryndia.pdf"
+    ],
+    "review": "Ri Bhoi eri weaving. Ask Khasi weavers about local wording and colour choices. Plain game bands carry no claimed community meaning."
+  },
+  "rajasthan": {
+    "status": "needs cultural review",
+    "approved": false,
+    "sources": [
+      "https://handmadeinrajasthan.rajasthan.gov.in/content/industries/handmadeinrajasthandepartment/artandcraft/textilework/tyeanddye.html"
+    ],
+    "review": "Leheriya-inspired diagonal ripples, no cross-checks."
+  },
+  "odisha": {
+    "status": "needs cultural review",
+    "approved": false,
+    "sources": [
+      "https://eodbodisha.odisha.gov.in/Upload/ODOP/Prod_Desc/Sambalpur.pdf"
+    ],
+    "review": "Sambalpuri Bandha uses tied and dyed yarn. Stepped diamonds are an invented game abstraction."
+  },
+  "regional": {
+    "status": "needs cultural review",
+    "approved": false,
+    "review": "Source review 2026-12-15 completed for the six lane variants and Keeper text. Obtain practitioner approval for wording and rendered designs before enabling. Includes the new Karnataka lane outfit."
+  }
+}

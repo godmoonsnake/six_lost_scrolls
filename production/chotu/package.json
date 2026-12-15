@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "openvino-genai-node": "^2026.5.1"
+  }
+}

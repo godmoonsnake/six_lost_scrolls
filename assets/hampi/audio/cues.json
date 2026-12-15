@@ -1,0 +1,191 @@
+{
+  "elephant": {
+    "file": "elephant.wav",
+    "seconds": 1.3,
+    "loop": false,
+    "caption": "Elephant pillar rings",
+    "peak": 0.65
+  },
+  "hum-elephant": {
+    "file": "hum-elephant.wav",
+    "seconds": 0.52,
+    "loop": false,
+    "caption": "Chotu sings the elephant note",
+    "peak": 0.65
+  },
+  "peacock": {
+    "file": "peacock.wav",
+    "seconds": 1.3,
+    "loop": false,
+    "caption": "Peacock pillar rings",
+    "peak": 0.65
+  },
+  "hum-peacock": {
+    "file": "hum-peacock.wav",
+    "seconds": 0.52,
+    "loop": false,
+    "caption": "Chotu sings the peacock note",
+    "peak": 0.65
+  },
+  "lion": {
+    "file": "lion.wav",
+    "seconds": 1.3,
+    "loop": false,
+    "caption": "Lion pillar rings",
+    "peak": 0.65
+  },
+  "hum-lion": {
+    "file": "hum-lion.wav",
+    "seconds": 0.52,
+    "loop": false,
+    "caption": "Chotu sings the lion note",
+    "peak": 0.65
+  },
+  "bull": {
+    "file": "bull.wav",
+    "seconds": 1.3,
+    "loop": false,
+    "caption": "Bull pillar rings",
+    "peak": 0.65
+  },
+  "hum-bull": {
+    "file": "hum-bull.wav",
+    "seconds": 0.52,
+    "loop": false,
+    "caption": "Chotu sings the bull note",
+    "peak": 0.65
+  },
+  "chotu-3": {
+    "file": "chotu-3.wav",
+    "seconds": 1.95,
+    "loop": false,
+    "caption": "Chotu sings 3 notes",
+    "peak": 0.65
+  },
+  "chotu-4": {
+    "file": "chotu-4.wav",
+    "seconds": 2.6,
+    "loop": false,
+    "caption": "Chotu sings 4 notes",
+    "peak": 0.65
+  },
+  "chotu-5": {
+    "file": "chotu-5.wav",
+    "seconds": 3.25,
+    "loop": false,
+    "caption": "Chotu sings 5 notes",
+    "peak": 0.65
+  },
+  "explore": {
+    "file": "explore.ogg",
+    "seconds": 20.0,
+    "loop": true,
+    "caption": "Meera\u2019s theme \u2022 explore",
+    "peak": 0.386
+  },
+  "chase": {
+    "file": "chase.ogg",
+    "seconds": 12.8,
+    "loop": true,
+    "caption": "Meera\u2019s theme \u2022 chase",
+    "peak": 0.381
+  },
+  "step-a": {
+    "file": "step-a.wav",
+    "seconds": 0.2,
+    "loop": false,
+    "caption": "Boot on stone",
+    "peak": 0.52
+  },
+  "step-b": {
+    "file": "step-b.wav",
+    "seconds": 0.19,
+    "loop": false,
+    "caption": "Second footstep",
+    "peak": 0.52
+  },
+  "land": {
+    "file": "land.wav",
+    "seconds": 0.44,
+    "loop": false,
+    "caption": "Landing",
+    "peak": 0.52
+  },
+  "stone": {
+    "file": "stone.wav",
+    "seconds": 1.65,
+    "loop": false,
+    "caption": "Stone rolls",
+    "peak": 0.52
+  },
+  "door": {
+    "file": "door.wav",
+    "seconds": 1.95,
+    "loop": false,
+    "caption": "Passage opens",
+    "peak": 0.52
+  },
+  "slide": {
+    "file": "slide.wav",
+    "seconds": 0.5,
+    "loop": false,
+    "caption": "Slide",
+    "peak": 0.52
+  },
+  "break": {
+    "file": "break.wav",
+    "seconds": 0.82,
+    "loop": false,
+    "caption": "Stone cracks",
+    "peak": 0.52
+  },
+  "jump": {
+    "file": "jump.wav",
+    "seconds": 0.32,
+    "loop": false,
+    "caption": "Jump",
+    "peak": 0.39
+  },
+  "echo": {
+    "file": "echo.wav",
+    "seconds": 1.42,
+    "loop": false,
+    "caption": "Echo",
+    "peak": 0.39
+  },
+  "ui": {
+    "file": "ui.wav",
+    "seconds": 0.13,
+    "loop": false,
+    "caption": "Ui",
+    "peak": 0.39
+  },
+  "retry": {
+    "file": "retry.wav",
+    "seconds": 0.38,
+    "loop": false,
+    "caption": "Retry",
+    "peak": 0.39
+  },
+  "reward": {
+    "file": "reward.wav",
+    "seconds": 2.6,
+    "loop": false,
+    "caption": "Scroll obtained",
+    "peak": 0.65
+  },
+  "wind": {
+    "file": "wind.ogg",
+    "seconds": 12.0,
+    "loop": true,
+    "caption": "Wind in the ruins",
+    "peak": 0.096
+  },
+  "dadu-temp": {
+    "file": "dadu-temp.wav",
+    "seconds": 18.55,
+    "loop": false,
+    "caption": "Meera, if you're hearing this, they've found me. The six scrolls of Nalanda are real. Together, they lead to the Last Library. You cannot let him have it. Follow the journal. I'm sorry, my dear.",
+    "peak": 0.7521
+  }
+}

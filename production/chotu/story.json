@@ -1,0 +1,171 @@
+{
+  "title": "The Six Lost Scrolls",
+  "chapter": "The Singing Stones",
+  "location": "Hampi • Karnataka",
+  "recording": "dadu-temp",
+  "panels": [
+    {
+      "cue": "01",
+      "crop": [
+        0,
+        0,
+        835,
+        469
+      ],
+      "speaker": "The journal",
+      "line": "Legend tells of six travellers who carried the scrolls out of Nalanda by firelight."
+    },
+    {
+      "cue": "01",
+      "crop": [
+        838,
+        0,
+        834,
+        469
+      ],
+      "speaker": "Meera",
+      "line": "Six scrolls. Six places. Hold on, Dadu. I’m coming.",
+      "audio": "dadu-temp",
+      "afterAudio": true
+    },
+    {
+      "cue": "02",
+      "crop": [
+        0,
+        472,
+        835,
+        469
+      ],
+      "speaker": "Venkanna",
+      "line": "The stones sing, child, but only for those who listen."
+    },
+    {
+      "cue": "03",
+      "crop": [
+        838,
+        472,
+        834,
+        469
+      ],
+      "speaker": "Chotu",
+      "line": "One down! Five more, and only a little bit of almost dying."
+    }
+  ],
+  "lesson": [
+    "At the temple we listen to the guide and leave the stone untouched. Here we can play my practice pillars.",
+    "Follow the animals as I play. When Chotu finishes, repeat the same path."
+  ],
+  "notes": [
+    "elephant",
+    "peacock",
+    "lion",
+    "bull"
+  ],
+  "sequence": [
+    1,
+    3,
+    2,
+    4,
+    1
+  ],
+  "spacingMs": 650,
+  "hints": {
+    "order": [
+      [
+        "Listen for who sings first.",
+        "Did those last two trade places?"
+      ],
+      [
+        "Replay and trace the order with your finger.",
+        "Watch the second flash before choosing the third."
+      ]
+    ],
+    "glyph": [
+      [
+        "Which animal made that sound?",
+        "Listen again and watch the carving."
+      ],
+      [
+        "Try naming each animal as it lights up.",
+        "Watch the carving you keep choosing. Does it flash on that beat?"
+      ]
+    ]
+  },
+  "reward": "Scroll of Sound",
+  "power": "Echo Strike",
+  "trial": "Use Echo Strike on the cracked barrier.",
+  "note": "Venkanna taught me to listen before I touch. I want Dadu to hear this melody.",
+  "card": {
+    "title": "A chariot in the courtyard",
+    "fact": "At Hampi, the stone chariot stands in the courtyard of the Vijaya Vithala Temple. The temple’s Ranga Mantapa is known for its musical pillars.",
+    "fiction": "Meera’s four practice pillars, the secret melody and Echo Strike belong to this adventure.",
+    "action": "Explore the district photo gallery. At the monument, leave the carvings untouched.",
+    "source": "https://vijayanagara.nic.in/en/tourist-place/stone-chariot-hampi/",
+    "section": "Vijaya Vithala Temple",
+    "checked": "2026-12-14",
+    "review": "Regional review pending"
+  },
+  "pins": [
+    "Hampi",
+    "Dholavira",
+    "Alappuzha",
+    "Meghalaya",
+    "Abhaneri",
+    "Konark"
+  ],
+  "menus": {
+    "title": [
+      "New Game",
+      "Continue",
+      "Settings",
+      "Credits"
+    ],
+    "pause": [
+      "Resume",
+      "Restart checkpoint",
+      "Settings",
+      "Journal",
+      "Title"
+    ],
+    "settings": [
+      "Music",
+      "Voice",
+      "Effects",
+      "Captions",
+      "High contrast",
+      "Text size",
+      "Reduced motion",
+      "Timing assist",
+      "Controls"
+    ],
+    "prompts": [
+      "Listen",
+      "Repeat",
+      "Replay",
+      "Ask Chotu",
+      "Jump",
+      "Slide",
+      "Interact",
+      "Turn",
+      "Echo Strike"
+    ],
+    "recording": [
+      "Play",
+      "Pause",
+      "Replay",
+      "Transcript"
+    ],
+    "finish": [
+      "Chapter complete",
+      "Open journal",
+      "Replay Hampi"
+    ]
+  },
+  "credits": [
+    "The Six Lost Scrolls",
+    "Visual development • OpenAI image generation",
+    "Music and effects • Original synthesized score",
+    "Temporary narration • Microsoft Ravi",
+    "Heritage reference • Vijayanagara District"
+  ]
+}

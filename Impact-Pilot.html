@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leathmind · Heritage recall pilot</title>
+<style>
+body{background:#092226;color:#f6eed9;font:18px/1.55 system-ui;margin:4vh auto;padding:0 4vw;max-width:760px}
+h1,legend,summary{color:#ffda8b}button,select,input{font:inherit}button{padding:10px 16px;border:1px solid #ffc566;border-radius:10px;background:#ffda8b;color:#102729;cursor:pointer}fieldset{margin:18px 0;border:1px solid #5b817a}label{display:block;margin:9px 0}input[type=number]{width:5em}#message{color:#ffe2ae}details{margin-top:32px}summary{cursor:pointer}a{color:#ffda8b}
+</style>
+<small>LEATHMIND · THE SIX LOST SCROLLS</small>
+<h1>What stays with you after the journey?</h1>
+<p>Optional adult pilot · Private review tool. The game never reads these responses. Nothing is sent online or saved by this page. Close it to discard the session. Use only after study approval and informed consent.</p>
+<form id="pilot"><section id="begin">
+<p>Use one session per person. Alternate which form comes first and which type of help is available. Give both groups the same tasks and equal time. Skip any question by choosing “Pass”. You can withdraw at any time.</p>
+<label><input required type="checkbox"> I am 18 or older and choose to participate. I understand that a facilitator may record anonymous totals only with my consent.</label>
+<label>First question set <select id="first"><option>A</option><option>B</option></select></label>
+<label>Assigned help <select id="mode"><option>Fixed</option><option>OpenVINO</option></select></label>
+</section><div id="items"></div><button id="next">Begin</button> <button type="button" id="reset">Discard session</button></form>
+<p id="message" role="status"></p>
+<script>
+const questions=[
+["Which Hampi feature inspired the listening puzzle?","Which feature is associated with the Vijaya Vithala Temple’s musical tradition?","Stone pillars","Reservoirs","Root bridges"],
+["What supplied Dholavira’s ancient water system?","What seasonal resource fed Dholavira’s reservoirs?","Water from streams","Ocean tides","Glacier ice"],
+["Why do snake boat crews sing together?","What do the songs help the rowers coordinate?","Their strokes","A gate mechanism","Water depth"],
+["Who guides living root bridges in Meghalaya?","Whose knowledge underpins the living bridges shown here?","Khasi and Jaintia communities","Konark chariot sculptors","Alappuzha boat crews"],
+["Why did people gather at Chand Baori?","What did the stepwell offer people in the heat?","Water and relief from heat","A boat course","A place to climb monuments"],
+["What can Konark’s carved wheels help tell?","What do the sundial features of the wheels indicate?","Time of day","River depth","Number of boats"],
+["What is a responsible way to experience musical stone?","What should you do at a protected historic structure?","Respect barriers and listen to an authorised recording","Tap the stone to test it","Climb for a closer look"],
+["Which part of Meera’s adventure is fiction?","Which feature was invented for the game?","The Collector’s magic wards","Water reservoirs","Living bridges"]
+];
+const el=id=>document.getElementById(id);
+let stage=0,before;
+function draw(b){
+ el("items").replaceChildren();
+ questions.forEach(([a,z,right,x,y],i)=>{
+ const field=document.createElement("fieldset"),title=document.createElement("legend");
+ title.textContent=b?z:a;field.append(title);
+ const choices=[right,x,y],shift=(i*2+Number(b))%3;
+ for(const index of [shift,(shift+1)%3,(shift+2)%3,3]){
+ const label=document.createElement("label"),input=document.createElement("input");
+ input.type="radio";input.name="q"+i;input.required=true;input.value=index;
+ label.append(input," "+(choices[index]||"Pass"));field.append(label)}
+ el("items").append(field)});
+ window.scrollTo(0,0)
+}
+function score(){const f=new FormData(el("pilot"));const a=questions.map((_,i)=>f.get("q"+i));return {correct:a.filter(x=>x==="0").length,skipped:a.filter(x=>x==="3").length}}
+el("reset").onclick=()=>{stage=0;before=undefined;el("begin").hidden=false;el("items").replaceChildren();el("message").textContent="";el("next").hidden=false;el("next").textContent="Begin";HTMLFormElement.prototype.reset.call(el("pilot"))};
+el("pilot").onsubmit=e=>{
+ e.preventDefault();
+ if(stage===0){el("begin").hidden=true;draw(el("first").value==="B");el("next").textContent="Finish before-play questions"}
+ if(stage===1){before=score();el("items").replaceChildren();el("message").textContent="Play the assigned session now. Return here afterwards.";el("next").textContent="Start after-play questions"}
+ if(stage===2){el("message").textContent="";draw(el("first").value==="A");el("next").textContent="Show anonymous totals"}
+ if(stage===3){
+ const after=score();el("next").hidden=true;el("items").replaceChildren();
+ el("message").textContent=[el("mode").value,"first form "+el("first").value,"before "+before.correct+"/8 ("+before.skipped+" skipped)","after "+after.correct+"/8 ("+after.skipped+" skipped)","change "+(after.correct-before.correct)+" points"].join(" · ");
+ }
+ stage++;
+};
+</script></html>

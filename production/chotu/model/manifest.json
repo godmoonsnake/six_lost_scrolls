@@ -1,0 +1,10 @@
+{
+  "revision": "tinybert-81d1926f-2x64-ov2026.5.1-v1",
+  "name": "cross-encoder/ms-marco-TinyBERT-L-2-v2",
+  "source": "https://huggingface.co/cross-encoder/ms-marco-TinyBERT-L-2-v2/tree/81d1926f67cb8eee2c2be17ca9f793c7c3bd20cc",
+  "training": "MS MARCO Passage Ranking (sentence-transformers/msmarco)",
+  "license": "Apache-2.0",
+  "licenseFile": "LICENSE",
+  "changes": "INT8 openvino_model_qint8_quantized reshaped to [2,64] with padding. Tokenizer converted from pinned source with openvino-tokenizers 2026.5.1. No additional training.",
+  "usage": "Rank exactly two reviewed candidates. No generated dialogue."
+}

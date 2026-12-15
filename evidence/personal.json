@@ -1,0 +1,92 @@
+[
+  {
+    "observation": "order",
+    "variant": "0",
+    "source": "OpenVINO · CPU (local)",
+    "task": "order",
+    "ms": "7",
+    "text": "Chotu · You had the right sounds, but their order changed. The first difference was on beat 1. Listen to the pair of sounds around the first change, then hum them back.",
+    "fixed": "Chotu · Keep the sounds you recognised. Listen again for their order."
+  },
+  {
+    "observation": "order",
+    "variant": "1",
+    "source": "OpenVINO · CPU (local)",
+    "task": "order",
+    "ms": "4",
+    "text": "Chotu · That happened twice. You had the right sounds, but their order changed. The first difference was on beat 1. Group the melody in pairs and leave a breath between pairs.",
+    "fixed": "Chotu · Trace the phrase in the air, one position at a time."
+  },
+  {
+    "observation": "glyph",
+    "variant": "0",
+    "source": "OpenVINO · CPU (local)",
+    "task": "glyph",
+    "ms": "7",
+    "text": "Chotu · Your last phrase included a different carving. The first difference was on beat 2. Watch which carving lights up when the melody reaches that beat.",
+    "fixed": "Chotu · Watch which animal lights up on the beat that changed."
+  },
+  {
+    "observation": "flow",
+    "variant": "1",
+    "source": "OpenVINO · CPU (local)",
+    "task": "water",
+    "ms": "5",
+    "text": "Chotu · The tank didn’t fill when you opened the sluice. 0 of 2 wells reached. Check the order of the wells separately from the pipe connections.",
+    "fixed": "Chotu · Trace the channel from the inlet to the first break before opening the sluice."
+  },
+  {
+    "observation": "whiff",
+    "variant": "0",
+    "source": "OpenVINO · CPU (local)",
+    "task": "training",
+    "ms": "4",
+    "text": "Chotu · Your last attack missed. Last move · palm. Check the gap between you at the start and end of your move.",
+    "fixed": "Chotu · Roll away after contact to make space for another approach."
+  },
+  {
+    "observation": "anchor",
+    "variant": "1",
+    "source": "OpenVINO · CPU (local)",
+    "task": "roots",
+    "ms": "6",
+    "text": "Chotu · You reached for a knot with no anchor. Trace a short branch back to the last valid knot.",
+    "fixed": "Chotu · Compare the sap left with the length of the path. Unwind an expensive turn."
+  },
+  {
+    "observation": "strings",
+    "variant": "0",
+    "source": "OpenVINO · CPU (local)",
+    "task": "puppet",
+    "ms": "4",
+    "text": "Chotu · You took a bow before all the rings matched. 3 rings off target. Watch what happens to the other rings when you pull a single string.",
+    "fixed": "Chotu · Compare the four ring heights with the gold marks."
+  },
+  {
+    "observation": "mirror",
+    "variant": "0",
+    "source": "OpenVINO · CPU (local)",
+    "task": "mirrors",
+    "ms": "5",
+    "text": "Chotu · The beam missed its target when you locked it. The first reflection went astray. Trace the beam from its source to the first change in direction.",
+    "fixed": "Chotu · Trace the beam and compare each dial with its marked spoke."
+  },
+  {
+    "observation": "seal",
+    "variant": "1",
+    "source": "OpenVINO · CPU (local)",
+    "task": "library",
+    "ms": "3",
+    "text": "Chotu · You channelled light with the ring still misaligned. 4 arrows still out. Treat the circle as a loop, including the last and first marks.",
+    "fixed": "Chotu · Watch how the neighbouring arrow turns in the opposite direction."
+  },
+  {
+    "observation": "reach",
+    "variant": "1",
+    "source": "OpenVINO · CPU (local)",
+    "task": "collector",
+    "ms": "4",
+    "text": "Chotu · The power didn’t reach the Collector. Try changing your distance before spending another power.",
+    "fixed": "Chotu · Read the visible ward and recall the regional lesson it resembles."
+  }
+]

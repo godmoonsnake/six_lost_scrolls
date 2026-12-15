@@ -1,0 +1,432 @@
+{
+  "door": [
+    "That door was still sealed when you tried it.",
+    "Check which house has gained colour since your last visit.",
+    "Compare the power on the door with the empty spaces in your journal."
+  ],
+  "distance": [
+    "You tried the interaction out of reach.",
+    "Look for the prompt to change as you move closer.",
+    "Try one small change of position before trying again."
+  ],
+  "ledge": [
+    "You called before reaching the ledge.",
+    "Look at your feet when the call goes out.",
+    "Land first, then call from a standstill."
+  ],
+  "seen": [
+    "The lantern watch spotted you.",
+    "Look for the moment the two pools of light overlap.",
+    "Study one patrol from cover before committing to a crossing."
+  ],
+  "order": [
+    "You had the right sounds, but their order changed.",
+    "Listen to the pair of sounds around the first change, then hum them back.",
+    "Group the melody in pairs and leave a breath between pairs."
+  ],
+  "glyph": [
+    "Your last phrase included a different carving.",
+    "Watch which carving lights up when the melody reaches that beat.",
+    "Try giving each animal a nickname and whispering the phrase."
+  ],
+  "early": [
+    "Your strike came before the gold window.",
+    "Watch the gap between the ring and the stone shrink.",
+    "Let one pulse pass without striking. Match the next with your breath."
+  ],
+  "late": [
+    "Your strike landed after the gold window.",
+    "Notice where the moving ring is just before the colour changes.",
+    "Prepare your finger a beat earlier and keep the same tempo."
+  ],
+  "ring": [
+    "You struck an unmarked pillar.",
+    "Follow the moving outline before listening for the beat.",
+    "Separate finding the target from timing the strike."
+  ],
+  "beam": [
+    "You met the low beam while upright.",
+    "Watch the height of the opening as it reaches Meera.",
+    "Stay low until the back edge passes your scarf."
+  ],
+  "fall": [
+    "You fell through a gap.",
+    "Pick a landmark at the far lip and watch where your feet land.",
+    "Change only your takeoff point on the next run."
+  ],
+  "pulse": [
+    "The Guardian’s pulse caught you.",
+    "Watch the height of the wave before moving.",
+    "Practise clearing one pulse before worrying about the melody."
+  ],
+  "verse": [
+    "The Guardian rejected your note.",
+    "Listen for the transition between the last two sounds you heard.",
+    "Rehearse the phrase away from the stones before spending a charge."
+  ],
+  "charge": [
+    "You tried to strike with no charge.",
+    "Check the charge display after each pulse.",
+    "Treat gaining a charge and spending it as two separate beats."
+  ],
+  "wheel": [
+    "A turn moved a star out of alignment.",
+    "Watch both stars during a single turn.",
+    "Keep one star as a reference and predict where the other will land."
+  ],
+  "double": [
+    "Your double faded before you finished.",
+    "Notice how far you still had to go when the double vanished.",
+    "Rehearse the route before starting the countdown."
+  ],
+  "gate": [
+    "You tried the gate while seals were missing.",
+    "Look above the main path for ledges you passed beneath.",
+    "Work backwards from the last seal you collected."
+  ],
+  "flow": [
+    "The tank didn’t fill when you opened the sluice.",
+    "Follow the water from the inlet. Where does the channel stop carrying it?",
+    "Check the order of the wells separately from the pipe connections."
+  ],
+  "duplicate": [
+    "The seal you placed created a duplicate.",
+    "Trace the borders crossing that square, including coloured ones.",
+    "Rule out one symbol at a time before testing another."
+  ],
+  "locked": [
+    "You tried to change a studded seal.",
+    "Look for a fixed mark before moving a piece.",
+    "Use fixed stones as clues to nearby spaces."
+  ],
+  "storm": [
+    "The storm caught you before the exit.",
+    "Check what was still locked when the sand arrived.",
+    "Plan the next landmark before spending a charge."
+  ],
+  "way": [
+    "You reached the arch with keys still missing.",
+    "Check the key count before heading back to the arch.",
+    "Mentally divide the city into streets you have and have not visited."
+  ],
+  "flood": [
+    "The water caught up on the tower.",
+    "Watch the waterline after each bell.",
+    "Use a moving platform’s return trip to plan your next jump."
+  ],
+  "air": [
+    "Your air ran out underwater.",
+    "Watch your breath as you pass the last refill.",
+    "Plan a shorter stretch between refills, allowing for sideways drift."
+  ],
+  "guard": [
+    "Your opponent blocked your attack.",
+    "Look for when their hands drop after an exchange.",
+    "Leave a gap between approaches and see if their defence changes."
+  ],
+  "low": [
+    "A low attack got under your defence.",
+    "Watch the opponent’s hips as they shift their weight.",
+    "Practise recognising low attacks before starting a combo."
+  ],
+  "hit": [
+    "You took a hit in close combat.",
+    "Watch for the shoulder moving before the strike.",
+    "Leave room after your first exchange to recover."
+  ],
+  "break": [
+    "Your guard broke under pressure.",
+    "Watch the guard meter during a long exchange.",
+    "Make space between blocks so your guard can recover."
+  ],
+  "collision": [
+    "An obstacle slowed the boat.",
+    "Look farther up the lane between strokes.",
+    "Plan a clear line before committing to a sprint."
+  ],
+  "rowEarly": [
+    "Your recent strokes landed ahead of the beat.",
+    "Listen for the drum while the rings close.",
+    "Let the drum catch up to your hands for one stroke."
+  ],
+  "rowLate": [
+    "Your recent strokes landed behind the beat.",
+    "Watch how far the rings have passed each other.",
+    "Count the space between beats so you can prepare sooner."
+  ],
+  "row": [
+    "The rival reached the finish first.",
+    "Check whether you lose speed between strokes or at obstacles.",
+    "Hold a steady rhythm for a few strokes before chasing a sprint."
+  ],
+  "chest": [
+    "You tried to release the lock before the chest and your stance lined up.",
+    "Compare the chest’s base with the edges of the plate.",
+    "Check your footing separately from the chest’s position."
+  ],
+  "anchor": [
+    "You reached for a knot with no anchor.",
+    "Look at the next column before moving.",
+    "Trace a short branch back to the last valid knot."
+  ],
+  "sap": [
+    "Your planned branch cost more sap than you had left.",
+    "Compare the cost of a straight link with a diagonal.",
+    "Count the remaining columns before choosing a detour."
+  ],
+  "bud": [
+    "Your branch skipped a marked bud.",
+    "Check which markers have actually lit up.",
+    "Trace the branch back to the last lit marker."
+  ],
+  "rain": [
+    "Rain washed out the unfinished path.",
+    "Check which part took the longest to plan.",
+    "Decide on a short section before starting the clock."
+  ],
+  "ice": [
+    "Your grip ran out on a slippery hold.",
+    "Notice how quickly the grip bar drains on blue stone.",
+    "Pick a resting place before moving onto wet rock."
+  ],
+  "grip": [
+    "Your grip ran out on the wall.",
+    "Look for a place where your grip comes back.",
+    "Plan two reaches together to spend less time hanging."
+  ],
+  "torrent": [
+    "You reached into the torrent without bracing.",
+    "Watch for white water before committing to a reach.",
+    "Separate steadying your stance from making the next move."
+  ],
+  "hold": [
+    "You reached for an empty hold.",
+    "Check the height of the next row before moving sideways.",
+    "Trace the reachable arc with your eyes before reaching."
+  ],
+  "thorn": [
+    "Your scarf caught on the thorns.",
+    "Watch the height of the lowest branch.",
+    "Keep your silhouette small until the whole branch passes."
+  ],
+  "burn": [
+    "The fire reached you on the bridge.",
+    "Notice where you stop moving to look for a bud.",
+    "Scan for the next growth point while crossing the current span."
+  ],
+  "grow": [
+    "Your call was outside the growth area.",
+    "Notice when the nearest bud starts glowing.",
+    "Try a shorter approach to the bud before calling."
+  ],
+  "strings": [
+    "You took a bow before all the rings matched.",
+    "Watch what happens to the other rings when you pull a single string.",
+    "Compare the whole silhouette after one pull, before choosing another."
+  ],
+  "stairs": [
+    "You tried to cross a stair that was unavailable.",
+    "Look for the difference between a painted edge and a real landing.",
+    "Check the light and the path separately before crossing."
+  ],
+  "emblem": [
+    "That emblem broke the story order.",
+    "Think back to the last scene you performed.",
+    "Retell the story in your own words before choosing a symbol."
+  ],
+  "light": [
+    "The gate rejected your current light.",
+    "Compare the gate’s glow with the light on Meera.",
+    "Look back for places where the lighting can change."
+  ],
+  "breath": [
+    "You reached a submerged stair without enough breath.",
+    "Count the steps since your last pool.",
+    "Plan the underwater stretch before leaving a pool."
+  ],
+  "noise": [
+    "The alarm filled while the brass plate was sounding.",
+    "Watch the alert meter as you step on metal.",
+    "Try a quieter approach before relying on a distraction."
+  ],
+  "lamp": [
+    "The moving light was on you when the alarm filled.",
+    "Watch the second sweep separately from the scout.",
+    "Wait in cover long enough to see one complete sweep."
+  ],
+  "scout": [
+    "The scout could see you as the alarm filled.",
+    "Watch which way the scout faces as you leave cover.",
+    "Break the crossing into shorter trips between screens."
+  ],
+  "dawn": [
+    "Dawn broke before you reached the arch.",
+    "Notice where you wait through an entire patrol.",
+    "Save a distraction for the crossing that costs the most time."
+  ],
+  "lift": [
+    "The lift fell away beneath you.",
+    "Look for a change in the stone after contact.",
+    "Plan a landing before committing to the exchange."
+  ],
+  "lunge": [
+    "The Lieutenant’s lunge connected.",
+    "Watch the closing ring rather than the distance alone.",
+    "Let her commit before changing position."
+  ],
+  "mirror": [
+    "The beam missed its target when you locked it.",
+    "Trace the beam from its source to the first change in direction.",
+    "Predict how one turn affects the other dials before spending it."
+  ],
+  "seal": [
+    "You channelled light with the ring still misaligned.",
+    "Watch the two arrows on either side of a join.",
+    "Treat the circle as a loop, including the last and first marks."
+  ],
+  "turns": [
+    "You ran out of turns.",
+    "Check how many markers change on a single turn.",
+    "Plan a short chain of turns before trying it."
+  ],
+  "facing": [
+    "You matched the pose but missed the facing.",
+    "Watch the direction mark independently of the dancer.",
+    "Say the facing aloud as part of the pose name."
+  ],
+  "pose": [
+    "The stance differed from the carving.",
+    "Compare the arms and feet before the direction mark.",
+    "Rehearse a pair of poses as one short movement."
+  ],
+  "danceTime": [
+    "The dance timer expired.",
+    "Check where you pause to recall the sequence.",
+    "Practise the transition between two poses as a single beat."
+  ],
+  "roof": [
+    "The collapsing roof caught you.",
+    "Watch the distance between your heels and the broken edge.",
+    "Look one obstacle ahead so you can keep moving."
+  ],
+  "water": [
+    "You left the swimming stance inside the channel.",
+    "Watch for the far edge of the blue strip.",
+    "Hold a steady posture until the entire crossing is behind you."
+  ],
+  "mark": [
+    "You passed a power mark before clearing it.",
+    "Look at the mark’s shape before you reach it.",
+    "Recall the region that taught you this ability."
+  ],
+  "rocks": [
+    "Falling stone caught you in the marked area.",
+    "Watch the shadow on the floor as the stone falls.",
+    "Choose an unmarked landing before moving."
+  ],
+  "sweep": [
+    "The horizontal sweep caught you.",
+    "Compare the beam’s height with Meera’s shoulders.",
+    "Practise changing height without also moving forward."
+  ],
+  "ward": [
+    "Your strike met an intact ward.",
+    "Look for the shield effect before committing to a chain.",
+    "Recall what changed the last time a ward flickered."
+  ],
+  "predict": [
+    "The Collector read your repeated move.",
+    "Notice how his reaction changes when a move repeats.",
+    "Vary the rhythm of your next exchange."
+  ],
+  "rush": [
+    "The Collector’s rush connected.",
+    "Watch his first shift forward.",
+    "Keep an escape lane clear before closing in."
+  ],
+  "eclipse": [
+    "The eclipse caught you outside the safe area.",
+    "Watch how the floor changes as the light fades.",
+    "Plan a route out before attacking again."
+  ],
+  "orb": [
+    "The violet orb reached you.",
+    "Watch how its size changes on approach.",
+    "Recall the reflection lesson at Konark."
+  ],
+  "wave": [
+    "A wave caught you.",
+    "Compare the height of the wave with Meera’s stance.",
+    "Respond to one wave before starting your next attack."
+  ],
+  "wing": [
+    "A turn broke part of your lit path.",
+    "Watch how the neighbouring mirror moves.",
+    "Follow the last steady stretch of light before adjusting anything."
+  ],
+  "whiff": [
+    "Your last attack missed.",
+    "Check the gap between you at the start and end of your move.",
+    "Let your opponent step into reach before starting a chain."
+  ],
+  "echoHeight": [
+    "You were near the seal but at the wrong height.",
+    "Watch where the glowing mark sits relative to Meera’s shoulder.",
+    "Rehearse the movement once without using the power."
+  ],
+  "crest": [
+    "That move didn’t change the guard’s defence.",
+    "Compare the crest with the one from your last encounter.",
+    "Try treating the defence and the opening as separate moments."
+  ],
+  "facingBoth": [
+    "The pose and its facing both differed.",
+    "Look at the silhouette separately from the direction mark.",
+    "Try grouping the pose and its direction into a single word."
+  ],
+  "stack": [
+    "The seal struck while you were in its path.",
+    "Look for the shadow that grows before impact.",
+    "Leave room to move sideways during the exchange."
+  ],
+  "branch": [
+    "The root gave way under your feet.",
+    "Look at how far the span has grown before leaving the ledge.",
+    "Keep a steady run while scanning for the next anchor."
+  ],
+  "reach": [
+    "The power didn’t reach the Collector.",
+    "Watch the gap between you when the effect fades.",
+    "Try changing your distance before spending another power."
+  ],
+  "swim": [
+    "You ran out of breath between air pockets.",
+    "Look for a shorter way around the stone wall.",
+    "Break the trip into stretches and check your breath at each stop."
+  ],
+  "obstacle": [
+    "That passage didn’t respond to the power you had ready.",
+    "Look at the material blocking the path.",
+    "Recall where you first crossed a similar obstacle."
+  ],
+  "wellOrder": [
+    "Water reached the outlet, but the wells weren’t all supplied in order.",
+    "Follow the numbers as the water moves.",
+    "Trace the channel backwards and notice where a branch rejoins."
+  ],
+  "cooldown": [
+    "You tried to use a power while it was recharging.",
+    "Watch the scroll icon as it fills.",
+    "Leave space between casts to recover."
+  ],
+  "orbWait": [
+    "You tried to reflect the orb outside its timing window.",
+    "Watch the orb’s approach without chasing it.",
+    "Rehearse the rhythm of the approach before the next cast."
+  ],
+  "ringMove": [
+    "Your pull shifted a ring that was already lined up.",
+    "Look for two rings that move together.",
+    "Predict which marks will stay put before touching another string."
+  ]
+}

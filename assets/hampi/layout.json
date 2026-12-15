@@ -1,0 +1,136 @@
+{
+  "viewport": [
+    1280,
+    720
+  ],
+  "units": "logical px, x right y down. Ground spans are inclusive start and exclusive end.",
+  "layers": [
+    "vista",
+    "backdrop",
+    "arches",
+    "objects",
+    "actors",
+    "foliage",
+    "light",
+    "hud"
+  ],
+  "bazaar": {
+    "floor": 544,
+    "spans": [
+      [
+        0,
+        1280
+      ]
+    ],
+    "spawn": 108,
+    "keeper": 845,
+    "ledge": [
+      490,
+      448,
+      176,
+      96
+    ]
+  },
+  "hall": {
+    "floor": 608,
+    "spans": [
+      [
+        0,
+        1280
+      ]
+    ],
+    "door": [
+      500,
+      42,
+      280,
+      376
+    ],
+    "pillars": [
+      428,
+      630,
+      832,
+      1034
+    ],
+    "height": 294,
+    "heroHeight": 214
+  },
+  "corridor": {
+    "floor": 576,
+    "spans": [
+      [
+        0,
+        832
+      ],
+      [
+        960,
+        2080
+      ],
+      [
+        2208,
+        3328
+      ]
+    ],
+    "beam": [
+      1472,
+      456,
+      192,
+      60
+    ],
+    "repeat": 1280,
+    "seam": "alternate mirrored repeats, mask joints with column",
+    "layers": [
+      "vista",
+      "arches",
+      "floor",
+      "actors",
+      "vine"
+    ],
+    "tileWidth": 192,
+    "landings": [
+      1000,
+      2248
+    ]
+  },
+  "chariot": {
+    "floor": 592,
+    "spans": [
+      [
+        0,
+        1280
+      ]
+    ],
+    "wheels": [
+      [
+        505,
+        468
+      ],
+      [
+        773,
+        468
+      ]
+    ],
+    "radius": 84,
+    "stepDegrees": 45,
+    "target": [
+      2,
+      6
+    ]
+  },
+  "passage": {
+    "floor": 576,
+    "spans": [
+      [
+        0,
+        1280
+      ]
+    ],
+    "blocker": [
+      978,
+      272,
+      146,
+      290
+    ],
+    "open": "hide blocker after Echo, emit debris",
+    "exit": 1050
+  }
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "name": "canvas-1797295241363",
+    "quality": "chase",
+    "gpu": "NVIDIA GeForce RTX 5070",
+    "transitionOver50": 0,
+    "transitionWorst": 0,
+    "frames": 12074,
+    "seconds": 68.44659999990463,
+    "p99": 11.100000023841858,
+    "worst": 80.70000004768372,
+    "where": "escape",
+    "over50": 2,
+    "blur": 1
+  },
+  {
+    "name": "canvas-1797295331268",
+    "quality": "chase",
+    "gpu": "NVIDIA GeForce RTX 5070",
+    "transitionOver50": 0,
+    "transitionWorst": 0,
+    "frames": 12254,
+    "seconds": 68.42319999992847,
+    "p99": 5.899999976158142,
+    "worst": 81.5,
+    "where": "escape",
+    "over50": 3,
+    "blur": 0
+  },
+  {
+    "name": "offline-1797294923348",
+    "quality": "HIGH",
+    "gpu": "NVIDIA GeForce RTX 5070",
+    "transitionOver50": 2,
+    "transitionWorst": 399.10000002384186,
+    "frames": 18756,
+    "seconds": 104.5967999997139,
+    "p99": 6.5,
+    "worst": 82.20000004768372,
+    "where": "escape",
+    "over50": 4,
+    "blur": 0
+  },
+  {
+    "name": "offline-1797295101253",
+    "quality": "LOW",
+    "gpu": "NVIDIA GeForce RTX 5070",
+    "transitionOver50": 2,
+    "transitionWorst": 311.8000000715256,
+    "frames": 18571,
+    "seconds": 103.62810000014305,
+    "p99": 6.100000023841858,
+    "worst": 57.10000002384186,
+    "where": "escape",
+    "over50": 2,
+    "blur": 0
+  }
+]

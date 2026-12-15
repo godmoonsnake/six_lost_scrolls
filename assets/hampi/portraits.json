@@ -1,0 +1,108 @@
+{
+  "frames": {
+    "meeraFace": {
+      "frame": {
+        "x": 62,
+        "y": 22,
+        "w": 513,
+        "h": 591
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 513,
+        "h": 591
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 513,
+        "h": 591
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    "guideFace": {
+      "frame": {
+        "x": 635,
+        "y": 20,
+        "w": 601,
+        "h": 592
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 601,
+        "h": 592
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 601,
+        "h": 592
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    "birdFace": {
+      "frame": {
+        "x": 73,
+        "y": 695,
+        "w": 464,
+        "h": 529
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 464,
+        "h": 529
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 464,
+        "h": 529
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    "icon": {
+      "frame": {
+        "x": 656,
+        "y": 651,
+        "w": 567,
+        "h": 564
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 567,
+        "h": 564
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 567,
+        "h": 564
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "image": "portraits.png",
+    "size": {
+      "w": 1254,
+      "h": 1254
+    },
+    "scale": "1"
+  }
+}

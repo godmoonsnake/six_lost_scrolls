@@ -1,0 +1,9 @@
+node_modules/
+dist/
+out/
+test-results/
+.env*
+*.log
+*.zip
+*.exe
+*.lnk

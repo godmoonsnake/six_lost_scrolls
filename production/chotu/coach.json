@@ -1,0 +1,626 @@
+{
+  "lane": [
+    [
+      "Find the next landmark",
+      "Follow the painted house on your map. Its colour marks a story you can enter.",
+      "Where is the painted house on the map?"
+    ],
+    [
+      "Revisit a memory",
+      "Look inside a restored house. Its exhibits connect the power you earned to a real place.",
+      "What did I earn in this restored house?"
+    ]
+  ],
+  "gallery": [
+    [
+      "Explore the house",
+      "Look for an exhibit that reminds you of a challenge.",
+      "Explore the house"
+    ],
+    [
+      "Remember the Keeper",
+      "Compare the Keeper’s lesson with the power named in the journal.",
+      "Remember the Keeper"
+    ]
+  ],
+  "bazaar": [
+    [
+      "Reach the key",
+      "Look for a ledge where Chotu can hear your call.",
+      "How do I call Chotu for a key?"
+    ],
+    [
+      "Find the teacher",
+      "Once the key is safe, follow the street towards Venkanna.",
+      "Where should I look after finding the key?"
+    ]
+  ],
+  "lesson": [
+    [
+      "Listen to the teacher",
+      "Listen for the way Venkanna separates the sounds.",
+      "Listen to the teacher"
+    ],
+    [
+      "Recognise the carving",
+      "Picture a carving each time you hear its note.",
+      "Recognise the carving"
+    ]
+  ],
+  "patrol": [
+    [
+      "Scout exposure",
+      "Use a column to break sight. Check both lanterns before leaving cover.",
+      "Scout exposure"
+    ],
+    [
+      "Collect keys",
+      "Remember the way back to the middle arch as you collect the keys.",
+      "Collect keys"
+    ]
+  ],
+  "pillars": [
+    [
+      "Remember sound",
+      "Hum the opening before trying the whole phrase.",
+      "Remember sound"
+    ],
+    [
+      "Match carving",
+      "Name each carving as it lights up, then repeat the names in rhythm.",
+      "Match carving"
+    ]
+  ],
+  "order": [
+    [
+      "Sequence changed",
+      "Keep the sounds you recognised. Listen again for their order.",
+      "What changed in the order of sounds?"
+    ],
+    [
+      "Repeated swap",
+      "Trace the phrase in the air, one position at a time.",
+      "I keep swapping the same beats. How can I trace their positions?"
+    ]
+  ],
+  "glyph": [
+    [
+      "Different carving",
+      "Watch which animal lights up on the beat that changed.",
+      "Which animal lights up on a changed beat?"
+    ],
+    [
+      "Repeated carving",
+      "Give each animal a short name and chant along on replay.",
+      "How do I remember the names of the animals?"
+    ]
+  ],
+  "guardian": [
+    [
+      "Watch ring",
+      "Watch the marked ring shrink before striking.",
+      "Watch ring"
+    ],
+    [
+      "Find rhythm",
+      "Keep a steady pulse between the gold flashes.",
+      "Find rhythm"
+    ]
+  ],
+  "escape": [
+    [
+      "Clear gaps",
+      "Watch the edge ahead of Meera instead of the boulder.",
+      "Clear gaps"
+    ],
+    [
+      "Landing trouble",
+      "Choose a landing spot before leaving the ledge.",
+      "Landing trouble"
+    ]
+  ],
+  "warden": [
+    [
+      "Charge notes",
+      "Look for the teal window to charge a note with a jump or slide.",
+      "When can I charge my notes?"
+    ],
+    [
+      "Recall sequence",
+      "Memorise the carvings before spending the notes you charged.",
+      "How do I spend my charged notes in order?"
+    ]
+  ],
+  "wheels": [
+    [
+      "Align stars",
+      "Pick a fixed star as a reference for the moving wheel.",
+      "How do I align one wheel with a star?"
+    ],
+    [
+      "Linked movement",
+      "Watch which other marks move when you turn a wheel.",
+      "What moves when I turn linked wheels?"
+    ]
+  ],
+  "echo": [
+    [
+      "Activate seal",
+      "Look for the gold mark before using Echo.",
+      "Where does Echo work on gold seals?"
+    ],
+    [
+      "Plate and double",
+      "On a glowing plate, a double can help you reach a higher mark.",
+      "How can I reach the high seal above a plate?"
+    ]
+  ],
+  "ruins": [
+    [
+      "Find seals",
+      "Scan both high and low ledges for seals.",
+      "Where can I find missing seals?"
+    ],
+    [
+      "Cracked gate",
+      "Think back to what Echo did to marked stone in Hampi.",
+      "What power works on cracked stone?"
+    ]
+  ],
+  "water": [
+    [
+      "Trace flow",
+      "Trace the channel from the inlet to the first break before opening the sluice.",
+      "How can I follow the water channel from the inlet?"
+    ],
+    [
+      "Linked rotation",
+      "Look for matching letters. Turning one stone can reverse its partner.",
+      "Why does my partner stone turn when I rotate a letter?"
+    ]
+  ],
+  "seals": [
+    [
+      "Compare row",
+      "Check which symbol is already present in the row and box.",
+      "Compare row"
+    ],
+    [
+      "Check diagonal",
+      "Trace both coloured diagonals before committing a seal. Leave the studded ones alone.",
+      "Check diagonal"
+    ]
+  ],
+  "storm": [
+    [
+      "Find keys",
+      "Check which keys you still need before heading for the arch.",
+      "I need keys for the arch."
+    ],
+    [
+      "Spend charge",
+      "Consider whether a shortcut saves more time than freezing the storm.",
+      "Should I freeze the storm or spend a charge on a shortcut?"
+    ]
+  ],
+  "dive": [
+    [
+      "Find path",
+      "Scan for the next pocket in order before swimming around a wall.",
+      "How do I swim around a wall?"
+    ],
+    [
+      "Low breath",
+      "Treat the air pockets as rest stops. Watch your breath between them.",
+      "Where can I refill my breath?"
+    ]
+  ],
+  "flood": [
+    [
+      "Moving ledge",
+      "Watch a blue ledge travel before committing to a jump.",
+      "Moving ledge"
+    ],
+    [
+      "Bell progress",
+      "Listen for a bell before climbing past its ledge. Each one buys room above the flood.",
+      "Bell progress"
+    ]
+  ],
+  "training": [
+    [
+      "Approach",
+      "Check your reach before trying a palm or kick.",
+      "How can I check my reach for a palm or kick?"
+    ],
+    [
+      "Movement",
+      "Roll away after contact to make space for another approach.",
+      "How can I move away after a hit?"
+    ]
+  ],
+  "spar": [
+    [
+      "Defence",
+      "Try guarding through the opening exchange.",
+      "Defence"
+    ],
+    [
+      "Combo",
+      "Build a chain from contact instead of starting it across the room.",
+      "Combo"
+    ]
+  ],
+  "pearls": [
+    [
+      "Swim current",
+      "Allow for the sideways current on the way to the next numbered pearl.",
+      "Swim current"
+    ],
+    [
+      "Low air",
+      "Watch your air. Each pearl gives you another full breath.",
+      "Low air"
+    ]
+  ],
+  "race": [
+    [
+      "Stroke rhythm",
+      "Listen for the drum and watch where the rings meet.",
+      "When do I row on the drum beat?"
+    ],
+    [
+      "Race lanes",
+      "Look up the lane between strokes. Plan a clear line before a hazard reaches the bow.",
+      "How can I avoid hazards in the lane?"
+    ]
+  ],
+  "early": [
+    [
+      "Early rowing",
+      "Your recent strokes have tended to arrive early. Wait for the rings to meet.",
+      "Early rowing"
+    ],
+    [
+      "Listen for beat",
+      "Hum the drum part for a moment before joining the beat.",
+      "Listen for beat"
+    ]
+  ],
+  "late": [
+    [
+      "Late rowing",
+      "Your recent strokes have tended to arrive late. Prepare while the rings are closing.",
+      "Late rowing"
+    ],
+    [
+      "Listen for beat",
+      "Count the drum pulse between strokes so the next beat feels predictable.",
+      "Listen for beat"
+    ]
+  ],
+  "captain": [
+    [
+      "Close guard",
+      "Guard through the rush. Watch for a pause before committing to a counter.",
+      "How do I guard a rush at close range?"
+    ],
+    [
+      "Distance",
+      "Use the deck to make space and let the captain miss before closing in.",
+      "How do I use distance on the deck?"
+    ]
+  ],
+  "chest": [
+    [
+      "Break screen",
+      "Think about the spin you learned in the training hall.",
+      "Where did I learn a spinning move?"
+    ],
+    [
+      "Heavy chest",
+      "Line up with the chest before pushing towards the plate.",
+      "How do I push a chest onto a plate?"
+    ]
+  ],
+  "roots": [
+    [
+      "Reach buds",
+      "Look one column ahead and plan how to touch each marked bud.",
+      "How do I plan a column ahead for marked buds?"
+    ],
+    [
+      "Sap budget",
+      "Compare the sap left with the length of the path. Unwind an expensive turn.",
+      "How can I save sap on an expensive path?"
+    ]
+  ],
+  "trail": [
+    [
+      "Thorns",
+      "Watch the height of the hanging thorns before choosing a move.",
+      "How do I avoid hanging thorns?"
+    ],
+    [
+      "Log",
+      "Remember the strength you brought from Kerala when the trail is blocked.",
+      "How do I move the log blocking the trail?"
+    ]
+  ],
+  "climb": [
+    [
+      "Torrent",
+      "Watch for white water. Brace before reaching through it.",
+      "Torrent"
+    ],
+    [
+      "Grip drain",
+      "Blue holds drain grip quickly. Look for moss before your grip runs out.",
+      "Grip drain"
+    ]
+  ],
+  "bridge": [
+    [
+      "Grow span",
+      "Watch for a green bud close enough to answer Root Call.",
+      "Where can I grow a bridge?"
+    ],
+    [
+      "Swing",
+      "Look for purple knots above longer gaps and plan your landing.",
+      "Where is a place to swing over a gap?"
+    ]
+  ],
+  "ladder": [
+    [
+      "Root bed",
+      "Look for a glowing bed where roots can climb.",
+      "Root bed"
+    ],
+    [
+      "Upper bud",
+      "At the top, look across the ravine for the next place to grow.",
+      "Upper bud"
+    ]
+  ],
+  "puppet": [
+    [
+      "String height",
+      "Compare the four ring heights with the gold marks.",
+      "String height"
+    ],
+    [
+      "Linked pulls",
+      "Read the signed changes together. A pull can shift more than one ring.",
+      "Linked pulls"
+    ]
+  ],
+  "stairs": [
+    [
+      "Story order",
+      "Recall the story emblems before choosing a flight of stairs.",
+      "Story order"
+    ],
+    [
+      "Light gate",
+      "Look for a brass marker where the light can change before a gate.",
+      "Light gate"
+    ]
+  ],
+  "pool": [
+    [
+      "Reverse story",
+      "Walk the story backwards in your head before choosing stairs.",
+      "Reverse story"
+    ],
+    [
+      "Low breath",
+      "Count the moves from the blue pool to the far side of the water.",
+      "Low breath"
+    ]
+  ],
+  "stealth": [
+    [
+      "Exposed",
+      "Use a dark screen for cover and watch the patrol before crossing.",
+      "Where can I hide from the patrol?"
+    ],
+    [
+      "Distraction",
+      "Let Chotu draw attention away while you plan the crossing.",
+      "Can Chotu distract the scout while I cross?"
+    ]
+  ],
+  "lantern": [
+    [
+      "Second light",
+      "Watch the second sweep as well as the scout before leaving cover.",
+      "Second light"
+    ],
+    [
+      "Noise",
+      "Check for brass plates and slow your steps before crossing them.",
+      "Noise"
+    ]
+  ],
+  "lift": [
+    [
+      "Lunge",
+      "Watch for the Lieutenant to commit to a lunge before dodging.",
+      "Lunge"
+    ],
+    [
+      "Recovery",
+      "Look for a recovery on the same stone and a safe way off it.",
+      "Recovery"
+    ]
+  ],
+  "strings": [
+    [
+      "Linked rings",
+      "Watch the neighbouring ring when you pull a string.",
+      "Linked rings"
+    ],
+    [
+      "Swing",
+      "Check all four lights before swinging for the arch.",
+      "Swing"
+    ]
+  ],
+  "mirrors": [
+    [
+      "Light path",
+      "Trace the beam and compare each dial with its marked spoke.",
+      "How can I trace a light beam to the marked spoke?"
+    ],
+    [
+      "Coupled dials",
+      "Read the signed changes together before spending another turn.",
+      "Why do other dials change after one turn?"
+    ]
+  ],
+  "dance": [
+    [
+      "Pose order",
+      "Group the poses into a short phrase and rehearse it before moving.",
+      "How can I rehearse a short dance phrase?"
+    ],
+    [
+      "Facing mark",
+      "Remember the direction as part of each pose.",
+      "Which way should I face during each pose?"
+    ]
+  ],
+  "reverse": [
+    [
+      "Reverse pose",
+      "Start your mental replay at the end of the dance.",
+      "How can I repeat the dance backwards?"
+    ],
+    [
+      "Flip facing",
+      "Check the reflection of each facing mark as well as the stance.",
+      "How do I reflect a facing mark?"
+    ]
+  ],
+  "gifts": [
+    [
+      "Power colours",
+      "Recall which obstacles answered Echo and which answered roots.",
+      "Power colours"
+    ],
+    [
+      "Water",
+      "Remember how Water Walker carried you through a submerged passage.",
+      "Water"
+    ]
+  ],
+  "lenses": [
+    [
+      "Guard crest",
+      "Read the crest before trying to close on a guard.",
+      "Guard crest"
+    ],
+    [
+      "Charge light",
+      "A cleared wheel gives you a place to charge before reflecting light.",
+      "Charge light"
+    ]
+  ],
+  "roof": [
+    [
+      "Jump timing",
+      "Watch the next mark before the roof gives way behind you.",
+      "Jump timing"
+    ],
+    [
+      "Red light",
+      "Think about how you redirected the light at the wheel.",
+      "Red light"
+    ]
+  ],
+  "horse": [
+    [
+      "Water passage",
+      "Recall the swimming lesson when the path turns blue.",
+      "Which lesson helps with a blue path?"
+    ],
+    [
+      "Final gap",
+      "Look past the last obstacle to the landing by the stone horse.",
+      "How do I land on the stone horse?"
+    ]
+  ],
+  "library": [
+    [
+      "Linked arrows",
+      "Watch how the neighbouring arrow turns in the opposite direction.",
+      "Linked arrows"
+    ],
+    [
+      "Wraparound",
+      "Treat the last and first scrolls as neighbours when planning your remaining turns.",
+      "Wraparound"
+    ]
+  ],
+  "collector": [
+    [
+      "Visible ward",
+      "Read the visible ward and recall the regional lesson it resembles.",
+      "Visible ward"
+    ],
+    [
+      "Melee recovery",
+      "Watch the last kick in the chain. Leave space until the Collector recovers.",
+      "Melee recovery"
+    ]
+  ],
+  "orb": [
+    [
+      "Violet orb",
+      "Watch how close the violet orb is before trying a reflection.",
+      "Violet orb"
+    ],
+    [
+      "Wave height",
+      "Look at the height of the wave before choosing how to evade it.",
+      "Wave height"
+    ]
+  ],
+  "wing": [
+    [
+      "Beam height",
+      "Follow the lit path upwards to the first unlit mirror.",
+      "Beam height"
+    ],
+    [
+      "Linked mirror",
+      "Watch the next mirror when you turn this one. It moves backwards.",
+      "Linked mirror"
+    ]
+  ],
+  "floodWard": [
+    [
+      "Flood ward",
+      "Think back to crossing water in Gujarat. Watch the ward after gathering water.",
+      "How do I handle a water ward?"
+    ],
+    [
+      "Falling seals",
+      "Watch the shadows on the floor while closing the distance.",
+      "How can I avoid a falling seal?"
+    ]
+  ],
+  "slide": [
+    [
+      "Low clearance",
+      "Read the height of the stone before jumping. A low opening calls for a slide.",
+      "Low clearance"
+    ],
+    [
+      "Relic",
+      "Look for a gold anchor before trying to grab a relic.",
+      "Relic"
+    ]
+  ]
+}

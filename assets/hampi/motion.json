@@ -1,0 +1,237 @@
+{
+  "clips": {
+    "idle": {
+      "frames": [
+        "idle1",
+        "idle2",
+        "idle3",
+        "idle4",
+        "idle5",
+        "idle6"
+      ],
+      "fps": 6,
+      "loop": true
+    },
+    "run": {
+      "frames": [
+        "run1",
+        "run2",
+        "run3",
+        "run4",
+        "run5",
+        "run6",
+        "run7",
+        "run8"
+      ],
+      "fps": 12,
+      "loop": true
+    },
+    "jump": {
+      "frames": [
+        "takeoff",
+        "jump",
+        "fall",
+        "land"
+      ],
+      "fps": 5,
+      "loop": false
+    },
+    "climb": {
+      "frames": [
+        "grab",
+        "climb",
+        "stand"
+      ],
+      "fps": 5,
+      "loop": false
+    },
+    "slide": {
+      "frames": [
+        "takeoff",
+        "slide",
+        "land"
+      ],
+      "fps": 5,
+      "loop": false
+    },
+    "roll": {
+      "frames": [
+        "takeoff",
+        "roll",
+        "land"
+      ],
+      "fps": 5,
+      "loop": false
+    },
+    "interact": {
+      "frames": [
+        "stand",
+        "interact",
+        "stand"
+      ],
+      "fps": 5,
+      "loop": false
+    },
+    "hurt": {
+      "frames": [
+        "hurt",
+        "land"
+      ],
+      "fps": 5,
+      "loop": false
+    },
+    "recover": {
+      "frames": [
+        "land",
+        "watch",
+        "stand"
+      ],
+      "fps": 5,
+      "loop": false
+    },
+    "echo": {
+      "frames": [
+        "watch",
+        "echo",
+        "stand"
+      ],
+      "fps": 5,
+      "loop": false
+    },
+    "celebration": {
+      "frames": [
+        "watch",
+        "celebrate",
+        "stand"
+      ],
+      "fps": 5,
+      "loop": false
+    },
+    "perch": {
+      "frames": [
+        "perch"
+      ],
+      "fps": 5,
+      "loop": true
+    },
+    "flap": {
+      "frames": [
+        "up",
+        "down"
+      ],
+      "fps": 10,
+      "loop": true
+    },
+    "scout": {
+      "frames": [
+        "up",
+        "down",
+        "up",
+        "down"
+      ],
+      "fps": 5,
+      "loop": false
+    },
+    "retrieve": {
+      "frames": [
+        "down",
+        "up"
+      ],
+      "fps": 5,
+      "loop": false,
+      "attach": {
+        "frame": "key",
+        "socket": "beak"
+      }
+    },
+    "hum": {
+      "frames": [
+        "perch",
+        "sing",
+        "perch"
+      ],
+      "fps": 5,
+      "loop": false
+    },
+    "guideIdle": {
+      "frames": [
+        "guideIdle"
+      ],
+      "fps": 5,
+      "loop": true
+    },
+    "speak": {
+      "frames": [
+        "guideSpeak",
+        "guideIdle"
+      ],
+      "fps": 5,
+      "loop": true
+    },
+    "demonstrate": {
+      "frames": [
+        "guideShow",
+        "guidePoint",
+        "guideShow"
+      ],
+      "fps": 5,
+      "loop": false
+    }
+  },
+  "units": "normalized from top left",
+  "sockets": {
+    "stand": {
+      "shoulder": [
+        0.72,
+        0.26
+      ],
+      "hand": [
+        0.76,
+        0.57
+      ]
+    },
+    "interact": {
+      "hand": [
+        0.96,
+        0.24
+      ]
+    },
+    "echo": {
+      "hand": [
+        0.93,
+        0.21
+      ]
+    },
+    "grab": {
+      "tether": [
+        0.54,
+        0.03
+      ]
+    },
+    "up": {
+      "beak": [
+        0.98,
+        0.44
+      ]
+    },
+    "down": {
+      "beak": [
+        0.95,
+        0.1
+      ]
+    }
+  },
+  "height": {
+    "stand": 112,
+    "guideIdle": 118,
+    "perch": 20
+  },
+  "body": [
+    40,
+    102
+  ],
+  "slideBody": [
+    70,
+    44
+  ]
+}

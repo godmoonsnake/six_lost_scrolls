@@ -1,0 +1,510 @@
+{
+  "rows": [
+    {
+      "stage": "lane",
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "lane",
+      "ms": "6",
+      "line": "Chotu · Follow the painted house on your map. Its colour marks a story you can enter."
+    },
+    {
+      "stage": "bazaar",
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "bazaar",
+      "ms": "9",
+      "line": "Chotu · Look for a ledge where Chotu can hear your call."
+    },
+    {
+      "stage": "lesson",
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "lesson",
+      "ms": "6",
+      "line": "Chotu · Listen for the way Venkanna separates the sounds."
+    },
+    {
+      "stage": "patrol",
+      "variant": "1",
+      "source": "OpenVINO · CPU (local)",
+      "task": "patrol",
+      "ms": "8",
+      "line": "Chotu · Remember the way back to the middle arch as you collect the keys."
+    },
+    {
+      "stage": "pillars",
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "pillars",
+      "ms": "5",
+      "line": "Chotu · Hum the opening before trying the whole phrase."
+    },
+    {
+      "stage": "pillars",
+      "guardian": true,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "guardian",
+      "ms": "5",
+      "line": "Chotu · Watch the marked ring shrink before striking."
+    },
+    {
+      "stage": "escape",
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "escape",
+      "ms": "3",
+      "line": "Chotu · Watch the edge ahead of Meera instead of the boulder."
+    },
+    {
+      "stage": "warden",
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "warden",
+      "ms": "4",
+      "line": "Chotu · Look for the teal window to charge a note with a jump or slide."
+    },
+    {
+      "stage": "wheels",
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "wheels",
+      "ms": "7",
+      "line": "Chotu · Pick a fixed star as a reference for the moving wheel."
+    },
+    {
+      "stage": "echo",
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "echo",
+      "ms": "3",
+      "line": "Chotu · Look for the gold mark before using Echo."
+    },
+    {
+      "stage": "dholavira",
+      "desert": 1,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "ruins",
+      "ms": "6",
+      "line": "Chotu · Scan both high and low ledges for seals."
+    },
+    {
+      "stage": "dholavira",
+      "desert": 2,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "water",
+      "ms": "4",
+      "line": "Chotu · Trace the channel from the inlet to the first break before opening the sluice."
+    },
+    {
+      "stage": "dholavira",
+      "desert": 3,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "water",
+      "ms": "7",
+      "line": "Chotu · Trace the channel from the inlet to the first break before opening the sluice."
+    },
+    {
+      "stage": "dholavira",
+      "desert": 4,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "water",
+      "ms": "7",
+      "line": "Chotu · Trace the channel from the inlet to the first break before opening the sluice."
+    },
+    {
+      "stage": "dholavira",
+      "desert": 5,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "seals",
+      "ms": "7",
+      "line": "Chotu · Check which symbol is already present in the row and box."
+    },
+    {
+      "stage": "dholavira",
+      "desert": 6,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "storm",
+      "ms": "10",
+      "line": "Chotu · Check which keys you still need before heading for the arch."
+    },
+    {
+      "stage": "dholavira",
+      "desert": 7,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "storm",
+      "ms": "5",
+      "line": "Chotu · Check which keys you still need before heading for the arch."
+    },
+    {
+      "stage": "dholavira",
+      "desert": 8,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "storm",
+      "ms": "6",
+      "line": "Chotu · Check which keys you still need before heading for the arch."
+    },
+    {
+      "stage": "dholavira",
+      "desert": 10,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "dive",
+      "ms": "5",
+      "line": "Chotu · Scan for the next pocket in order before swimming around a wall."
+    },
+    {
+      "stage": "dholavira",
+      "desert": 12,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "flood",
+      "ms": "9",
+      "line": "Chotu · Watch a blue ledge travel before committing to a jump."
+    },
+    {
+      "stage": "kerala",
+      "kerala": 1,
+      "variant": "1",
+      "source": "OpenVINO · CPU (local)",
+      "task": "training",
+      "ms": "7",
+      "line": "Chotu · Roll away after contact to make space for another approach."
+    },
+    {
+      "stage": "kerala",
+      "kerala": 2,
+      "variant": "1",
+      "source": "OpenVINO · CPU (local)",
+      "task": "spar",
+      "ms": "3",
+      "line": "Chotu · Build a chain from contact instead of starting it across the room."
+    },
+    {
+      "stage": "kerala",
+      "kerala": 3,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "pearls",
+      "ms": "5",
+      "line": "Chotu · Allow for the sideways current on the way to the next numbered pearl."
+    },
+    {
+      "stage": "kerala",
+      "kerala": 4,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "race",
+      "ms": "9",
+      "line": "Chotu · Listen for the drum and watch where the rings meet."
+    },
+    {
+      "stage": "kerala",
+      "kerala": 5,
+      "variant": "1",
+      "source": "OpenVINO · CPU (local)",
+      "task": "captain",
+      "ms": "7",
+      "line": "Chotu · Use the deck to make space and let the captain miss before closing in."
+    },
+    {
+      "stage": "kerala",
+      "kerala": 6,
+      "variant": "1",
+      "source": "OpenVINO · CPU (local)",
+      "task": "captain",
+      "ms": "8",
+      "line": "Chotu · Use the deck to make space and let the captain miss before closing in."
+    },
+    {
+      "stage": "kerala",
+      "kerala": 7,
+      "variant": "1",
+      "source": "OpenVINO · CPU (local)",
+      "task": "captain",
+      "ms": "5",
+      "line": "Chotu · Use the deck to make space and let the captain miss before closing in."
+    },
+    {
+      "stage": "kerala",
+      "kerala": 9,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "chest",
+      "ms": "4",
+      "line": "Chotu · Think about the spin you learned in the training hall."
+    },
+    {
+      "stage": "meghalaya",
+      "mountain": 1,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "roots",
+      "ms": "5",
+      "line": "Chotu · Look one column ahead and plan how to touch each marked bud."
+    },
+    {
+      "stage": "meghalaya",
+      "mountain": 2,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "roots",
+      "ms": "4",
+      "line": "Chotu · Look one column ahead and plan how to touch each marked bud."
+    },
+    {
+      "stage": "meghalaya",
+      "mountain": 3,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "trail",
+      "ms": "5",
+      "line": "Chotu · Watch the height of the hanging thorns before choosing a move."
+    },
+    {
+      "stage": "meghalaya",
+      "mountain": 4,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "climb",
+      "ms": "9",
+      "line": "Chotu · Watch for white water. Brace before reaching through it."
+    },
+    {
+      "stage": "meghalaya",
+      "mountain": 6,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "bridge",
+      "ms": "8",
+      "line": "Chotu · Watch for a green bud close enough to answer Root Call."
+    },
+    {
+      "stage": "meghalaya",
+      "mountain": 8,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "ladder",
+      "ms": "6",
+      "line": "Chotu · Look for a glowing bed where roots can climb."
+    },
+    {
+      "stage": "abhaneri",
+      "well": 1,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "puppet",
+      "ms": "7",
+      "line": "Chotu · Compare the four ring heights with the gold marks."
+    },
+    {
+      "stage": "abhaneri",
+      "well": 2,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "puppet",
+      "ms": "6",
+      "line": "Chotu · Compare the four ring heights with the gold marks."
+    },
+    {
+      "stage": "abhaneri",
+      "well": 3,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "puppet",
+      "ms": "7",
+      "line": "Chotu · Compare the four ring heights with the gold marks."
+    },
+    {
+      "stage": "abhaneri",
+      "well": 5,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "stairs",
+      "ms": "6",
+      "line": "Chotu · Recall the story emblems before choosing a flight of stairs."
+    },
+    {
+      "stage": "abhaneri",
+      "well": 6,
+      "variant": "1",
+      "source": "OpenVINO · CPU (local)",
+      "task": "pool",
+      "ms": "10",
+      "line": "Chotu · Count the moves from the blue pool to the far side of the water."
+    },
+    {
+      "stage": "abhaneri",
+      "well": 8,
+      "variant": "1",
+      "source": "OpenVINO · CPU (local)",
+      "task": "stealth",
+      "ms": "14",
+      "line": "Chotu · Let Chotu draw attention away while you plan the crossing."
+    },
+    {
+      "stage": "abhaneri",
+      "well": 9,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "lantern",
+      "ms": "7",
+      "line": "Chotu · Watch the second sweep as well as the scout before leaving cover."
+    },
+    {
+      "stage": "abhaneri",
+      "well": 11,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "lift",
+      "ms": "5",
+      "line": "Chotu · Watch for the Lieutenant to commit to a lunge before dodging."
+    },
+    {
+      "stage": "abhaneri",
+      "well": 13,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "strings",
+      "ms": "8",
+      "line": "Chotu · Watch the neighbouring ring when you pull a string."
+    },
+    {
+      "stage": "konark",
+      "sun": 1,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "mirrors",
+      "ms": "8",
+      "line": "Chotu · Trace the beam and compare each dial with its marked spoke."
+    },
+    {
+      "stage": "konark",
+      "sun": 2,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "mirrors",
+      "ms": "5",
+      "line": "Chotu · Trace the beam and compare each dial with its marked spoke."
+    },
+    {
+      "stage": "konark",
+      "sun": 3,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "mirrors",
+      "ms": "8",
+      "line": "Chotu · Trace the beam and compare each dial with its marked spoke."
+    },
+    {
+      "stage": "konark",
+      "sun": 5,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "dance",
+      "ms": "6",
+      "line": "Chotu · Group the poses into a short phrase and rehearse it before moving."
+    },
+    {
+      "stage": "konark",
+      "sun": 6,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "reverse",
+      "ms": "6",
+      "line": "Chotu · Start your mental replay at the end of the dance."
+    },
+    {
+      "stage": "konark",
+      "sun": 7,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "gifts",
+      "ms": "5",
+      "line": "Chotu · Recall which obstacles answered Echo and which answered roots."
+    },
+    {
+      "stage": "konark",
+      "sun": 9,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "lenses",
+      "ms": "9",
+      "line": "Chotu · Read the crest before trying to close on a guard."
+    },
+    {
+      "stage": "konark",
+      "sun": 10,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "lenses",
+      "ms": "4",
+      "line": "Chotu · Read the crest before trying to close on a guard."
+    },
+    {
+      "stage": "konark",
+      "sun": 11,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "roof",
+      "ms": "6",
+      "line": "Chotu · Watch the next mark before the roof gives way behind you."
+    },
+    {
+      "stage": "konark",
+      "sun": 12,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "horse",
+      "ms": "4",
+      "line": "Chotu · Recall the swimming lesson when the path turns blue."
+    },
+    {
+      "stage": "konark",
+      "sun": 14,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "library",
+      "ms": "4",
+      "line": "Chotu · Watch how the neighbouring arrow turns in the opposite direction."
+    },
+    {
+      "stage": "konark",
+      "sun": 19,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "collector",
+      "ms": "6",
+      "line": "Chotu · Read the visible ward and recall the regional lesson it resembles."
+    },
+    {
+      "stage": "konark",
+      "sun": 20,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "floodWard",
+      "ms": "7",
+      "line": "Chotu · Think back to crossing water in Gujarat. Watch the ward after gathering water."
+    },
+    {
+      "stage": "konark",
+      "sun": 21,
+      "variant": "0",
+      "source": "OpenVINO · CPU (local)",
+      "task": "orb",
+      "ms": "5",
+      "line": "Chotu · Watch how close the violet orb is before trying a reflection."
+    }
+  ],
+  "errors": [],
+  "calls": []
+}
